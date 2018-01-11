@@ -7,7 +7,7 @@
 1. Запустить "MSYS2 MinGW 32-bit"
 1. Выполнить 
 ```bash
-pacman -S mingw-w64-i686-gcc
+pacman -S mingw-w64-i686-gcc make
 ```
 7. Создать директорию `/c/prefix/vangers/src/Vangers/build` 
 ```bash
