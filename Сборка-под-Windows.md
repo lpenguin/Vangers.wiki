@@ -15,7 +15,11 @@
     ```
 1. Запустить `cmake`
     ```bash
+    # Если собираем master-ветку
+    cmake -G "MSYS Makefiles" -DCMAKE_INSTALL_PREFIX:PATH=c:/prefix/vangers  -DCMAKE_SHARED_LINKER_FLAGS=" -static-libgcc -static-libstdc++ -static" ..
+    # Если собираем HD-ветку, нужно выключить флаг BINARY_SCRIPT
     cmake -G "MSYS Makefiles" -DBINARY_SCRIPT=OFF -DCMAKE_INSTALL_PREFIX:PATH=c:/prefix/vangers  -DCMAKE_SHARED_LINKER_FLAGS=" -static-libgcc -static-libstdc++ -static" ..
+
     ```
 1. Запустить сборку
     ```bash
