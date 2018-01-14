@@ -36,6 +36,7 @@
     ```
 1. Скопировать бинарный файл и зависимости
     ```
+    cp src/vangers.exe dist/bin
     cp /c/prefix/vangers/bin/zlib1.dll dist/bin
     cp /c/prefix/vangers/bin/avformat-57.dll dist/bin
     cp /c/prefix/vangers/bin/avcodec-57.dll dist/bin
