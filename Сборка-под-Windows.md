@@ -29,3 +29,27 @@
     ```
 1. Результирующий `vangers.exe` будет в `/c/prefix/vangers/src/Vangers/build/src/vangers.exe`
 
+## Создание дистрибутива
+1. Создать папку `/c/prefix/vangers/src/Vangers/build/dist/bin`
+    ```bash
+    mkdir -p ./dist/bin
+    ```
+1. Скопировать бинарный файл и зависимости
+    ```
+    /c/prefix/vangers/bin/zlib1.dll dist/bin
+    /c/prefix/vangers/bin/avformat-57.dll dist/bin
+    /c/prefix/vangers/bin/avcodec-57.dll dist/bin
+    /c/prefix/vangers/bin/avutil-55.dll dist/bin
+    /c/prefix/vangers/bin/swresample-2.dll dist/bin
+    /c/prefix/vangers/bin/SDL2.dll dist/bin/
+    /c/prefix/vangers/bin/SDL2_image.dll dist/bin/
+    /c/prefix/vangers/bin/SDL2_net.dll dist/bin/
+    /c/prefix/vangers/lib/libclunk.dll dist/bin/
+    /c/prefix/vangers/bin/libvorbisfile-3.dll dist/bin/
+    /c/prefix/vangers/bin/libvorbis-0.dll dist/bin/
+    /c/prefix/vangers/bin/libogg-0.dll dist/bin/
+    ```
+1. Скопировать папку `data`
+     ```
+     cp -r ../data/ dist/
+     ```
