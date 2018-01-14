@@ -16,9 +16,9 @@
 1. Запустить `cmake`
     ```bash
     # Если собираем master-ветку
-    cmake -G "MSYS Makefiles" -DCMAKE_INSTALL_PREFIX:PATH=c:/prefix/vangers  -DCMAKE_SHARED_LINKER_FLAGS=" -static-libgcc -static-libstdc++ -static" ..
+    cmake -G "MSYS Makefiles" -DCMAKE_INSTALL_PREFIX:PATH=c:/prefix/vangers  ..
     # Если собираем HD-ветку, нужно выключить флаг BINARY_SCRIPT
-    cmake -G "MSYS Makefiles" -DBINARY_SCRIPT=OFF -DCMAKE_INSTALL_PREFIX:PATH=c:/prefix/vangers  -DCMAKE_SHARED_LINKER_FLAGS=" -static-libgcc -static-libstdc++ -static" ..
+    cmake -G "MSYS Makefiles" -DBINARY_SCRIPT=OFF -DCMAKE_INSTALL_PREFIX:PATH=c:/prefix/vangers  ..
 
     ```
 1. Запустить сборку
@@ -36,18 +36,22 @@
     ```
 1. Скопировать бинарный файл и зависимости
     ```
-    /c/prefix/vangers/bin/zlib1.dll dist/bin
-    /c/prefix/vangers/bin/avformat-57.dll dist/bin
-    /c/prefix/vangers/bin/avcodec-57.dll dist/bin
-    /c/prefix/vangers/bin/avutil-55.dll dist/bin
-    /c/prefix/vangers/bin/swresample-2.dll dist/bin
-    /c/prefix/vangers/bin/SDL2.dll dist/bin/
-    /c/prefix/vangers/bin/SDL2_image.dll dist/bin/
-    /c/prefix/vangers/bin/SDL2_net.dll dist/bin/
-    /c/prefix/vangers/lib/libclunk.dll dist/bin/
-    /c/prefix/vangers/bin/libvorbisfile-3.dll dist/bin/
-    /c/prefix/vangers/bin/libvorbis-0.dll dist/bin/
-    /c/prefix/vangers/bin/libogg-0.dll dist/bin/
+    cp /c/prefix/vangers/bin/zlib1.dll dist/bin
+    cp /c/prefix/vangers/bin/avformat-57.dll dist/bin
+    cp /c/prefix/vangers/bin/avcodec-57.dll dist/bin
+    cp /c/prefix/vangers/bin/avutil-55.dll dist/bin
+    cp /c/prefix/vangers/bin/swresample-2.dll dist/bin
+    cp /c/prefix/vangers/bin/SDL2.dll dist/bin/
+    cp /c/prefix/vangers/bin/SDL2_image.dll dist/bin/
+    cp /c/prefix/vangers/bin/SDL2_net.dll dist/bin/
+    cp /c/prefix/vangers/lib/libclunk.dll dist/bin/
+    cp /c/prefix/vangers/bin/libvorbisfile-3.dll dist/bin/
+    cp /c/prefix/vangers/bin/libvorbis-0.dll dist/bin/
+    cp /c/prefix/vangers/bin/libogg-0.dll dist/bin/
+    cp /c/msys2/mingw32/bin/libgcc_s_dw2-1.dll dist/bin
+    cp /c/msys2/mingw32/bin/libstdc++-6.dll dist/bin
+    cp /c/msys2/mingw32/bin/libwinpthread-1.dll dist/bin
+
     ```
 1. Скопировать папку `data`
      ```
