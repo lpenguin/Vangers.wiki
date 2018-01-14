@@ -5,26 +5,23 @@
 1. Установить **MSYS2** (http://www.msys2.org/) - (msys2-i686-xxx.exe - 32bit версия)
 1. Запустить "MSYS2 MinGW 32-bit"
 1. Выполнить 
-```bash
-pacman -S mingw-w64-i686-gcc mingw-w64-i686-cmake make
-```
-6. Создать директорию `/c/prefix/vangers/src/Vangers/build` 
-```bash
-mkdir /c/prefix/vangers/src/Vangers/build
-```
-7. Перейти в нее
-```bash
-cd /c/prefix/vangers/src/Vangers/build
-```
-8. Запустить `cmake`
-```bash
-cmake -G "MSYS Makefiles" -DCMAKE_INSTALL_PREFIX:PATH=c:/prefix/vangers  -DCMAKE_SHARED_LINKER_FLAGS=" -static-libgcc -static-libstdc++ -static" -DBINARY_SCRIPT=OFF ..
-```
-9. Запустить сборку
-```bash
-make
-# или
-make -j2 # 2 - количество ядер
-```
-10. Результирующий `vangers.exe` будет в `/c/prefix/vangers/src/Vangers/build/src/vangers.exe`
+    ```bash
+    pacman -S mingw-w64-i686-gcc mingw-w64-i686-cmake make
+    ```
+1. Создать директорию `/c/prefix/vangers/src/Vangers/build` и перейти в нее
+    ```bash
+    mkdir /c/prefix/vangers/src/Vangers/build
+    cd /c/prefix/vangers/src/Vangers/build
+    ```
+1. Запустить `cmake`
+    ```bash
+    cmake -G "MSYS Makefiles" -DBINARY_SCRIPT=OFF -DCMAKE_INSTALL_PREFIX:PATH=c:/prefix/vangers  -DCMAKE_SHARED_LINKER_FLAGS=" -static-libgcc -static-libstdc++ -static" ..
+    ```
+1. Запустить сборку
+    ```bash
+    make
+    # или
+    make -j2 # 2 - количество ядер
+    ```
+1. Результирующий `vangers.exe` будет в `/c/prefix/vangers/src/Vangers/build/src/vangers.exe`
 
