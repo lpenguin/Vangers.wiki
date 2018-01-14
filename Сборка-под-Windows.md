@@ -1,6 +1,6 @@
 # Сборка 32 битной версии
 
-1. Скачать архив с префиксом из https://gist.github.com/lpenguin/6081341f66ef064878cf9d1556866544. Распаковать в `с:\prefix\vangers` (так чтобы была папка `c:\prefix\vangers\bin`). 
+1. Скачать архив с префиксом из https://gist.github.com/lpenguin/34c250da40b4be51a688f9c433a77997. Распаковать в `с:\prefix\vangers` (так чтобы была папка `c:\prefix\vangers\bin`). 
 1. Положить исходники вангеров в `c:\prefix\vangers\src\Vangers`
 1. Установить **MSYS2** (http://www.msys2.org/) - (msys2-i686-xxx.exe - 32bit версия)
 1. Запустить "MSYS2 MinGW 32-bit"
@@ -32,7 +32,7 @@
 ## Создание дистрибутива
 1. Создать папку `/c/prefix/vangers/src/Vangers/build/dist/bin`
     ```bash
-    mkdir -p ./dist/bin
+    mkdir -p dist/bin
     ```
 1. Скопировать бинарный файл и зависимости
     ```
@@ -52,6 +52,7 @@
     cp /c/msys32/mingw32/bin/libgcc_s_dw2-1.dll dist/bin
     cp /c/msys32/mingw32/bin/libstdc++-6.dll dist/bin
     cp /c/msys32/mingw32/bin/libwinpthread-1.dll dist/bin
+    cp /c/msys32/mingw32/bin/libpng16-16.dll dist/bin
 
     ```
 1. Скопировать папку `data`
