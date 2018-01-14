@@ -1,6 +1,6 @@
 # Сборка 32 битной версии
 
-1. Скачать архив с префиксом из https://gist.github.com/lpenguin/34c250da40b4be51a688f9c433a77997. Распаковать в `с:\prefix\vangers` (так чтобы была папка `c:\prefix\vangers\bin`). 
+1. Скачать архив с префиксом из https://gist.github.com/lpenguin/6081341f66ef064878cf9d1556866544. Распаковать в `с:\prefix\vangers` (так чтобы была папка `c:\prefix\vangers\bin`). 
 1. Положить исходники вангеров в `c:\prefix\vangers\src\Vangers`
 1. Установить **MSYS2** (http://www.msys2.org/) - (msys2-i686-xxx.exe - 32bit версия)
 1. Запустить "MSYS2 MinGW 32-bit"
