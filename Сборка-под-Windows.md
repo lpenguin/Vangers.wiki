@@ -48,9 +48,9 @@
     cp /c/prefix/vangers/bin/libvorbisfile-3.dll dist/bin/
     cp /c/prefix/vangers/bin/libvorbis-0.dll dist/bin/
     cp /c/prefix/vangers/bin/libogg-0.dll dist/bin/
-    cp /c/msys2/mingw32/bin/libgcc_s_dw2-1.dll dist/bin
-    cp /c/msys2/mingw32/bin/libstdc++-6.dll dist/bin
-    cp /c/msys2/mingw32/bin/libwinpthread-1.dll dist/bin
+    cp /c/msys32/mingw32/bin/libgcc_s_dw2-1.dll dist/bin
+    cp /c/msys32/mingw32/bin/libstdc++-6.dll dist/bin
+    cp /c/msys32/mingw32/bin/libwinpthread-1.dll dist/bin
 
     ```
 1. Скопировать папку `data`
