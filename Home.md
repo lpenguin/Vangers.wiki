@@ -1,1 +1,4 @@
-Welcome to the Vangers wiki!
+## Оглавление
+
+* [[Сборка под Windows]]
+* [[Установка патча под Windows]]
