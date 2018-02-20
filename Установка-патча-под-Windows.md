@@ -1,0 +1,1 @@
+см. [[Install patch on Windows]]
