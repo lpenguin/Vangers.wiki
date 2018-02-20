@@ -1,4 +1,4 @@
 ## Оглавление
 
 * [[Сборка под Windows]]
-* [[Установка патча под Windows]]
+* [[Install patch on Windows]]
