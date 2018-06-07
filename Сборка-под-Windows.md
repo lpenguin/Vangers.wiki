@@ -30,7 +30,7 @@
     ```
 1. Результирующий `vangers.exe` будет в `/c/prefix/vangers/src/Vangers/build/src/vangers.exe`
 
-## Создание дистрибутива
+## Создание дистрибутива (сборки приложения, dll-библиотек и свойственных выбранным вами исходникам игровых данных)
 1. Создать папку `/c/prefix/vangers/src/Vangers/build/dist/bin`
     ```bash
     mkdir -p dist/bin
