@@ -53,6 +53,7 @@
     cp /c/msys32/mingw32/bin/libgcc_s_dw2-1.dll dist/bin
     cp /c/msys32/mingw32/bin/libstdc++-6.dll dist/bin
     cp /c/msys32/mingw32/bin/libwinpthread-1.dll dist/bin
+    cp /c/msys32/mingw32/bin/glew32.dll dist/bin
     cp /c/prefix/vangers/bin/libpng16-16.dll dist/bin
 
     ```
