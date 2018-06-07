@@ -2,12 +2,13 @@
 
 1. Скачать архив с префиксом из https://gist.github.com/lpenguin/6081341f66ef064878cf9d1556866544. Распаковать в `с:\prefix\vangers` (так чтобы была папка `c:\prefix\vangers\bin`). 
 1. Положить исходники вангеров в `c:\prefix\vangers\src\Vangers`
-1. Установить **MSYS2** (http://www.msys2.org/) - (msys2-i686-xxx.exe - 32bit версия)
+1. Установить **MSYS2** (http://www.msys2.org/) - (msys2-i686-xxx.exe - 32bit версия (**НУЖНА ИМЕННО 32-BIT ВЕРСИЯ!!!**)
 1. Запустить "MSYS2 MinGW 32-bit"
 1. Выполнить 
     ```bash
     pacman -S --needed mingw-w64-i686-gcc mingw-w64-i686-cmake make mingw-w64-i686-hdf5 mingw-w64-i686-glew mingw-w64-i686-glm git mingw-w64-i686-make mc
     ```
+1. Желательно после этого перезапустить "MSYS2 MinGW 32-bit"
 1. Создать директорию `/c/prefix/vangers/src/Vangers/build` и перейти в нее
     ```bash
     mkdir /c/prefix/vangers/src/Vangers/build
